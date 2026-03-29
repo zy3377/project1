@@ -2,11 +2,11 @@
 # project1
 智能文档助手
 
-# 企业智能文档管理平台
+# 企业技术文档检索平台
 
 ## 📖 项目介绍
 
-基于 Spring Boot 3.4 + Spring AI 1.0 的企业级 AI 智能文档管理平台，集成 RAG 检索增强生成、向量数据库和响应式编程技术，为企业提供智能化的文档检索、总结和知识管理解决方案。
+基于 Spring Boot 3.4 + Spring AI 1.0 的企业级 AI 智能文档检索平台，集成 RAG 检索增强生成、向量数据库和响应式编程技术，为企业提供智能化的文档检索、总结和知识管理解决方案。
 
 **核心定位：** 以企业文档管理为核心，AI 技术为驱动，打造高效、智能的企业知识管理体系。
 
@@ -191,8 +191,8 @@ sessionCache.computeIfAbsent(chatId, k -> new DocumentAgent());
 ## 📁 项目结构
 
 ```
-yu-ai-agent/
-├── src/main/java/com/yupi/yuaiagent/
+zy-ai-agent/
+├── src/main/java/com/zy/zyaiagent/
 │   ├── agent/                    # AI 智能体
 │   │   ├── YuManus.java         # 超级智能体
 │   │   ├── DocumentAgent.java   # 文档智能体
@@ -222,7 +222,7 @@ yu-ai-agent/
 │       ├── 编程基础问答 - Java基础篇.md
 │       ├── 编程基础问答 - Web开发篇.md
 │       └── 编程基础问答 - 框架应用篇.md
-└── yu-ai-agent-frontend/        # 前端 Vue3 项目
+└── zy-ai-agent-frontend/        # 前端 Vue3 项目
 ```
 
 ---
